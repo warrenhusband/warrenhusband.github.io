@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2127870366471405986",
+      "date": "2026-12-01",
+      "text": "There's a lot of potential here beyond environmental monitoring. Being able to continuously monitor large areas, spot changes faster, and automate more of the analysis could change how organizations understand what's happening on the ground. @nvidia #AI",
+      "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo-1680x945.jpeg"
+    },
+    {
       "id": "2127825067660747229",
       "date": "2026-12-01",
       "text": "Propaganda used to require people, money, and distribution networks. AI has dramatically lowered the cost of all three. Slopaganda is a pretty good name for what comes next. @OxUniPress #AI",
