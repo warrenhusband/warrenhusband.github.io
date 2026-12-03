@@ -339,6 +339,14 @@
   ],
   "linkedin": [
     {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534262702286782465/",
+      "urn": "urn:li:activity:7534262702286782465",
+      "date": "2026-12-03",
+      "text": "The harvest-now, decrypt-later threat makes this particularly important. Sensitive information collected today could remain valuable for years, even decades. Waiting until quantum computers can break existing encryption would be waiting too long.",
+      "link": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322903218.jpg"
+    },
+    {
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7534055019927486464/",
       "urn": "urn:li:share:7534055019927486464",
       "date": "2026-12-02",
