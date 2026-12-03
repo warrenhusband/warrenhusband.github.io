@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2128499525782241786",
+      "date": "2026-12-03",
+      "text": "Waiting until quantum computers can break today's encryption would be waiting too long. The migration to quantum-resistant cryptography is a massive undertaking, and the work needs to happen before the threat arrives.",
+      "link": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322908170.jpg"
+    },
+    {
       "id": "2128236525502476459",
       "date": "2026-12-02",
       "text": "This is a great example of what happens when you collect extraordinarily precise data at massive scale. Gaia wasn't directly looking at black holes so much as measuring stars well enough to reveal what was hiding alongside them @ScienceNews #Astronomy",
