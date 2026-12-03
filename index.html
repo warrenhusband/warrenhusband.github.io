@@ -49,7 +49,7 @@
         "url": "https://warrenhusband.com/",
         "name": "Warren Husband – CTO, EdgeTheory",
         "description": "Warren Husband is CTO of EdgeTheory, a narrative intelligence company. Bio, writing, talks, headshot, and ready-to-use bios for press and event organizers.",
-        "dateModified": "2026-12-03T08:58-06:00",
+        "dateModified": "2026-12-03T09:08-06:00",
         "inLanguage": "en-US",
         "isPartOf": { "@id": "https://warrenhusband.com/#website" },
         "mainEntity": { "@id": "https://warrenhusband.com/#person" }
@@ -106,8 +106,11 @@
         }, {
           "@type": "EducationalOccupationalCredential",
           "credentialCategory": "certification",
-          "name": "Certified Professional in Narrative Intelligence (CPNI)",
-          "dateCreated": "2026-07",
+          "name": "Certified Professional in Narrative Intelligence (CPNI), Level 1 – Foundations",
+          "dateCreated": "2026-07-13",
+          "identifier": "bf50118a-f830-4420-b9a1-3832a1a18167",
+          "url": "https://credsverse.com/credentials/bf50118a-f830-4420-b9a1-3832a1a18167",
+          "image": "https://warrenhusband.com/img/ncni-badge-480.png",
           "recognizedBy": {
             "@type": "Organization",
             "name": "National Center for Narrative Intelligence",
@@ -500,6 +503,10 @@
       border-radius: 2px;
     }
     .file-note { color: var(--muted); font-size: .9rem; margin-top: -.4rem; }
+    .credential { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
+    .credential .education { margin: 0; }
+    .credential-badge { flex: none; line-height: 0; }
+    .credential-badge img { width: 96px; height: 96px; }
     .press-bio {
       margin: .3rem 0 1.2rem;
       padding-left: 1rem;
@@ -595,7 +602,7 @@
       <div class="body">
         <p>Warren Husband is the Chief Technology Officer at <a href="https://edgetheory.com/?utm_source=warrenhusband.com&amp;utm_medium=referral&amp;utm_campaign=warren_husband_bio">EdgeTheory</a>, a narrative intelligence company that helps government and commercial organizations understand the information environment, including how narratives emerge and spread. Warren leads EdgeTheory's engineering team.</p>
         <p>Narrative intelligence is the work of understanding the stories that shape what people believe: Where they start, how they spread, and where they're heading. With more content online than any team can read, the goal is to spot a narrative early enough for leaders in government and business to act before it takes hold.</p>
-        <p>Warren has worked in software for more than 30 years, since 1995, as an engineer, team leader, IT director, and CTO. Before joining EdgeTheory in 2018, he spent much of that time building systems for healthcare and medical labs. He enjoys working with people as much as with code and keeps the business goal in view above the technical details. He is a Certified Professional in Narrative Intelligence (CPNI), certified by the National Center for Narrative Intelligence in July 2026. Warren lives in Mississippi.</p>
+        <p>Warren has worked in software for more than 30 years, since 1995, as an engineer, team leader, IT director, and CTO. Before joining EdgeTheory in 2018, he spent much of that time building systems for healthcare and medical labs. He enjoys working with people as much as with code and keeps the business goal in view above the technical details. He is a Certified Professional in Narrative Intelligence (CPNI), Level 1 – Foundations, issued by the National Center for Narrative Intelligence on July 13, 2026. Warren lives in Mississippi.</p>
       </div>
     </section>
     <section id="writing">
@@ -724,7 +731,7 @@
           </blockquote>
           <p class="label">Longer bio</p>
           <blockquote class="press-bio">
-            <p>Warren Husband is Chief Technology Officer at EdgeTheory, a narrative intelligence company that helps government and commercial organizations understand the information environment, including how narratives emerge and spread. He leads the engineering team behind EdgeTheory's narrative intelligence platform. Warren has worked in software for more than 30 years as an engineer, team leader, IT director, and CTO. Before joining EdgeTheory in 2018, he spent much of his career building systems for healthcare and medical labs. He holds a B.S. in Computer Science from Belhaven University and is a Certified Professional in Narrative Intelligence (CPNI), certified by the National Center for Narrative Intelligence in July 2026. He lives in Mississippi.</p>
+            <p>Warren Husband is Chief Technology Officer at EdgeTheory, a narrative intelligence company that helps government and commercial organizations understand the information environment, including how narratives emerge and spread. He leads the engineering team behind EdgeTheory's narrative intelligence platform. Warren has worked in software for more than 30 years as an engineer, team leader, IT director, and CTO. Before joining EdgeTheory in 2018, he spent much of his career building systems for healthcare and medical labs. He holds a B.S. in Computer Science from Belhaven University and is a Certified Professional in Narrative Intelligence (CPNI), Level 1 – Foundations, issued by the National Center for Narrative Intelligence on July 13, 2026. He lives in Mississippi.</p>
           </blockquote>
           <p class="label">Suggested introduction</p>
           <blockquote class="press-bio">
@@ -810,10 +817,18 @@
       </div>
     </section>
     <section id="education">
-      <div class="lbl"><span aria-hidden="true">07</span><h2>Education</h2></div>
+      <div class="lbl"><span aria-hidden="true">07</span><h2>Education &amp; certification</h2></div>
       <div class="body">
         <p class="education"><a href="https://www.belhaven.edu/">Belhaven University</a>, Jackson, MS. B.S. in Computer Science, minor in Business Administration, 1994&nbsp;–&nbsp;1998.</p>
-        <p class="education">Certified Professional in Narrative Intelligence (CPNI), National Center for Narrative Intelligence, July 2026.</p>
+        <div class="credential">
+          <a class="credential-badge" href="https://credsverse.com/credentials/bf50118a-f830-4420-b9a1-3832a1a18167" title="Verify credential">
+            <picture>
+              <source type="image/webp" srcset="/img/ncni-badge-240.webp 1x, /img/ncni-badge-480.webp 2x">
+              <img src="/img/ncni-badge-240.png" srcset="/img/ncni-badge-240.png 1x, /img/ncni-badge-480.png 2x" width="96" height="96" loading="lazy" decoding="async" alt="Certified Professional in Narrative Intelligence (CPNI) — verify credential">
+            </picture>
+          </a>
+          <p class="education">Certified Professional in Narrative Intelligence (CPNI), Level 1 – Foundations, issued by the National Center for Narrative Intelligence, July 13, 2026. <a href="https://credsverse.com/credentials/bf50118a-f830-4420-b9a1-3832a1a18167">Verify credential</a></p>
+        </div>
       </div>
     </section>
     <footer>
@@ -831,7 +846,7 @@
         <a href="https://edgetheory.com/contact?utm_source=warrenhusband.com&amp;utm_medium=referral&amp;utm_campaign=warren_husband_bio">Press &amp; speaking inquiries</a>
       </nav>
       <p>© 2026 Warren Husband</p>
-      <p>Last updated <time datetime="2026-12-03T08:58-06:00">December 3, 2026, 8:58 AM CT</time></p>
+      <p>Last updated <time datetime="2026-12-03T09:08-06:00">December 3, 2026, 9:08 AM CT</time></p>
     </footer>
   </div>
 </body>
