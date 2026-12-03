@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2128549857711575522",
+      "date": "2026-12-03",
+      "text": "Instead of manufacturing clothes and then trying to get them to fit, the robot builds the garment around the person.",
+      "link": "https://www.popsci.com/technology/mit-robot-weaves-clothes-from-plastic/",
+      "image": "https://www.popsci.com/wp-content/uploads/2026/12/MIT-glove.png?w=1200"
+    },
+    {
       "id": "2128499525782241786",
       "date": "2026-12-03",
       "text": "Waiting until quantum computers can break today's encryption would be waiting too long. The migration to quantum-resistant cryptography is a massive undertaking, and the work needs to happen before the threat arrives.",
