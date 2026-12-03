@@ -332,6 +332,14 @@
   ],
   "linkedin": [
     {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7534055019927486464/",
+      "urn": "urn:li:share:7534055019927486464",
+      "date": "2026-12-02",
+      "text": "Modern civilization runs on digital trust. If AI is accelerating the discovery of vulnerabilities in the cryptographic foundations supporting that trust, we're looking at a challenge that reaches virtually every industry.",
+      "link": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
+      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg"
+    },
+    {
       "url": "https://www.linkedin.com/posts/warren-husband_defense-drones-counteruas-share-7533904171465641986-vAb3/",
       "urn": "urn:li:activity:7533904171465641986",
       "date": "2026-12-02",
