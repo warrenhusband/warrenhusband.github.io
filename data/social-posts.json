@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2130044695514370352",
+      "date": "2026-12-07",
+      "text": "We may be approaching a shift from downloading apps to acquiring capabilities. Instead of navigating software ourselves, we'll increasingly rely on agents to find the right tools and get things done.",
+      "link": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
+      "image": "https://pbs.twimg.com/media/HY9tO0PWYAA_j4x.jpg"
+    },
+    {
       "id": "2130002018143965201",
       "date": "2026-12-07",
       "text": "The parallels with AI are fascinating. Both involve layers of processing before the final output becomes visible. Understanding how the brain decides could help us build AI whose reasoning is more transparent and explainable.",
@@ -401,6 +408,14 @@
     }
   ],
   "linkedin": [
+    {
+      "url": "https://www.linkedin.com/posts/warren-husband_we-may-be-approaching-a-shift-from-downloading-share-7535810389771616256-f6jG/",
+      "urn": "urn:li:share:7535810389771616256",
+      "date": "2026-12-07",
+      "text": "We may be approaching a shift from downloading apps to acquiring capabilities. Instead of navigating software ourselves, we'll increasingly rely on agents to find the right tools and get things done.",
+      "link": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg"
+    },
     {
       "url": "https://www.linkedin.com/posts/warren-husband_235-another-industry-moving-away-from-the-share-7535712236154163200-4PZH/",
       "urn": "urn:li:share:7535712236154163200",
