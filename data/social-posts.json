@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2130328463634805167",
+      "date": "2026-12-08",
+      "text": "The competitive dynamics may be the hardest part. Even if every lab recognizes the risks, nobody wants to slow down while everyone else keeps advancing. That makes international coordination just as important as technical safety.",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "image": "https://pbs.twimg.com/media/HZBybRdWMAAXLjQ.jpg"
+    },
+    {
       "id": "2130044695514370352",
       "date": "2026-12-07",
       "text": "We may be approaching a shift from downloading apps to acquiring capabilities. Instead of navigating software ourselves, we'll increasingly rely on agents to find the right tools and get things done.",
@@ -408,6 +415,14 @@
     }
   ],
   "linkedin": [
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536093987690967040/",
+      "urn": "urn:li:activity:7536093987690967040",
+      "date": "2026-12-08",
+      "text": "Every advance in autonomous and low-cost weapons creates pressure for a corresponding advance in defense. The pace of that cycle is becoming a strategic challenge in its own right.",
+      "link": "https://www.fastcompany.com/91652334/ukraine-and-russia-are-ushering-in-the-age-of-laser-warfare",
+      "image": "https://media.licdn.com/dms/image/sync/v2/D4E27AQGaOhsxni3lzA/articleshare-shrink_800/B4EaI9Hlr6HAAY-/0/1796321731488?e=2147483647&v=beta&t=y7t6gNrA57PI5IceoOstdaek0PY2LUvilxCBAeGdj2c"
+    },
     {
       "url": "https://www.linkedin.com/posts/warren-husband_we-may-be-approaching-a-shift-from-downloading-share-7535810389771616256-f6jG/",
       "urn": "urn:li:share:7535810389771616256",
