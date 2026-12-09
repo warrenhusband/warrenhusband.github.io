@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2130724178064212099",
+      "date": "2026-12-09",
+      "text": "AI doesn't have to produce sophisticated malware to be consequential. When relatively inexperienced actors can automate attacks against critical infrastructure at scale, the barrier to entry becomes a serious security concern.",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "image": "https://pbs.twimg.com/media/HZHXoeQW0AEFmVa.jpg"
+    },
+    {
       "id": "2130673854444114407",
       "date": "2026-12-09",
       "text": "This isn't just another AI security story. When AI starts finding weaknesses in the encryption we all depend on, the stakes get very real.",
