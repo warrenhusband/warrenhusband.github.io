@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2130769476404596993",
+      "date": "2026-12-09",
+      "text": "AI systems that help researchers build better AI could dramatically accelerate scientific progress. Making those capabilities accessible beyond a handful of frontier labs could be just as consequential as the technology itself.",
+      "link": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
+      "image": "https://pbs.twimg.com/media/HZIB-6RWMAEf0Li.jpg"
+    },
+    {
       "id": "2130724178064212099",
       "date": "2026-12-09",
       "text": "AI doesn't have to produce sophisticated malware to be consequential. When relatively inexperienced actors can automate attacks against critical infrastructure at scale, the barrier to entry becomes a serious security concern.",
