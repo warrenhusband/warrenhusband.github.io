@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2131402761967153244",
+      "date": "2026-12-11",
+      "text": "A vacation where the road trip drives itself. I can get behind that.",
+      "link": "https://www.fastcompany.com/91655148/elon-musks-best-idea-in-decades-an-airstream-that-drives-itself",
+      "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91655148-tesla-airstream.jpg"
+    },
+    {
       "id": "2131131860055118143",
       "date": "2026-12-10",
       "text": "Calling it a Starlink rival may be premature, but dismissing the strategic intent would be a mistake.",
@@ -471,6 +478,14 @@
     }
   ],
   "linkedin": [
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537168290612178945/",
+      "urn": "urn:li:activity:7537168290612178945",
+      "date": "2026-12-11",
+      "text": "One of the hardest things about this moment in AI is separating signal from hype. And that cuts both ways. There's a tendency to amplify worst-case scenarios around what AI might do, but also to embrace almost utopian promises about what it will deliver. Both deserve scrutiny.",
+      "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI-1200x678.png"
+    },
     {
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536799415399936000/",
       "urn": "urn:li:activity:7536799415399936000",
