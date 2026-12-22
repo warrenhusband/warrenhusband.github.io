@@ -1,6 +1,13 @@
 {
   "x": [
     {
+      "id": "2135442640732930160",
+      "date": "2026-12-22",
+      "text": "Every few years in software, the old way of doing things comes back once scale exposes the cost of the new one. The AI architecture everyone moved past in 2017 is making a comeback for that exact reason.",
+      "link": "https://spectrum.ieee.org/recurrent-neural-network",
+      "image": "https://spectrum.ieee.org/media-library/image.png?id=68941140&width=1200&height=600&coordinates=0%2C225%2C0%2C226"
+    },
+    {
       "id": "2135387226888388681",
       "date": "2026-12-22",
       "text": "Claude now writes nearly 100% of Anthropic's code, and it still took a newer model ten weeks later to catch a bug that slipped past every human and automated check. Speed is solved; verification is the hard part.",
