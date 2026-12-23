@@ -661,6 +661,14 @@
   ],
   "linkedin": [
     {
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7541522679066025984/",
+      "urn": "urn:li:share:7541522679066025984",
+      "date": "2026-12-23",
+      "text": "2026 has been a game changer for math. AI has claimed three Clay Millennium problems since September, and now OpenAI claims a proof of the Beal conjecture too -- a separate $1M prize unsolved for more than 30 years, with the formal version checked at MIT.",
+      "link": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
+      "image": "https://static.scientificamerican.com/dam/asset/3fc464e7-bb18-4fa7-8721-b0b6cd27dca4/Mosaic-for-Beal-Conjecture-Breakthrough.jpg?m=1797982354.756&w=1200"
+    },
+    {
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7541146069204807681/",
       "urn": "urn:li:share:7541146069204807681",
       "date": "2026-12-22",
